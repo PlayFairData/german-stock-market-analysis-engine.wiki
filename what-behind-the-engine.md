@@ -1,5 +1,3 @@
-Welcome to the german-stock-market-analysis-engine wiki!
-
 A critical part of the investment decision: ## business quality, price momentum and intrinsic value.
 They are three different things.
 
@@ -20,7 +18,7 @@ Overvalued  + deteriorating price:			**Reduce / exit candidate**
 broader objective: 
 identify stocks where capital can work, rather than simply holding good companies.
 
-The valuation part needs complementary from users expertise, like:
+The valuation part needs complementary from users model and expertise, like:
 Normalised free cash flow rather than one exceptional quarter.
 Sustainable operating margins over a full business cycle.
 Net debt, pension obligations and future investment requirements.
